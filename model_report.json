@@ -1,0 +1,71 @@
+{
+  "dataset": "C:\\Users\\Anubhav Tyagi\\Downloads\\Exam_Score_Prediction.csv",
+  "rows": 20000,
+  "train_rows": 16000,
+  "test_rows": 4000,
+  "best_model": "ridge",
+  "results": {
+    "ridge": {
+      "r2": 0.7330078857097011,
+      "mae": 7.8631180251335016,
+      "rmse": 9.772526953829939
+    },
+    "extra_trees": {
+      "r2": 0.7010338054737251,
+      "mae": 8.32978940147381,
+      "rmse": 10.34114675513828
+    },
+    "random_forest": {
+      "r2": 0.7063270652994611,
+      "mae": 8.265976568500001,
+      "rmse": 10.249191819704134
+    },
+    "xgboost": {
+      "r2": 0.7234128236010535,
+      "mae": 7.994252302352905,
+      "rmse": 9.946577711223195
+    }
+  },
+  "categories": {
+    "gender": [
+      "female",
+      "male",
+      "other"
+    ],
+    "course": [
+      "b.com",
+      "b.sc",
+      "b.tech",
+      "ba",
+      "bba",
+      "bca",
+      "diploma"
+    ],
+    "internet_access": [
+      "no",
+      "yes"
+    ],
+    "sleep_quality": [
+      "average",
+      "good",
+      "poor"
+    ],
+    "study_method": [
+      "coaching",
+      "group study",
+      "mixed",
+      "online videos",
+      "self-study"
+    ],
+    "facility_rating": [
+      "high",
+      "low",
+      "medium"
+    ],
+    "exam_difficulty": [
+      "easy",
+      "hard",
+      "moderate"
+    ]
+  }
+}
